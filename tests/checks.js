@@ -1,6 +1,6 @@
-import {drivable,extractRoads} from './roads.js'
-import {corcovado} from './terrain.js'
-import {paris} from './paris.js'
+import {drivable,extractRoads} from '../src/roads.js'
+import {corcovado} from '../src/terrain.js'
+import {paris} from '../src/paris.js'
 import * as T from 'three'
 import assert from 'node:assert/strict'
 for(const key of ['pedestrian','footway','cycleway','path','steps','sidewalk','track','bridleway']){
@@ -21,7 +21,7 @@ paris(tile)
 const bounds=new T.Box3().setFromObject(tile.mesh)
 assert(Math.abs(bounds.max.y-330)<.1)
 console.log('Trajetos, bloqueio do Corcovado e altura da Torre Eiffel verificados.')
-import {buildings,roof,rectangle,inside} from './footprints.js'
+import {buildings,roof,rectangle,inside} from '../src/footprints.js'
 const outside=[{x:0,y:0},{x:10,y:0},{x:10,y:10},{x:0,y:10},{x:0,y:0}]
 const hole=[{x:2,y:2},{x:2,y:8},{x:8,y:8},{x:8,y:2},{x:2,y:2}]
 const feature={properties:{},loadGeometry:()=>[outside,hole]}
@@ -39,7 +39,7 @@ for(let i=0;i<indices.length;i+=3){
 assert.equal(area,64)
 feature.properties.hide_3d=true;assert(!buildings(feature,1).length)
 console.log('Pátios, plantas irregulares e exclusões 3D verificados.')
-import {design,pigment} from './architecture.js'
+import {design,pigment} from '../src/architecture.js'
 const parcel=[{x:0,y:0},{x:12,y:0},{x:12,y:8},{x:0,y:8}]
 const house=design(parcel,[],7,1)
 assert.equal(house.small,true)
@@ -50,7 +50,7 @@ assert.equal(pigment('#ace'),0xaaccee)
 assert.equal(pigment('#ffaa53'),0xffaa53)
 assert.equal(pigment(undefined),0)
 console.log('Uso do solo, cor e independência de coordenadas verificados.')
-import {collisionGrid,covers} from './collision.js'
+import {collisionGrid,covers} from '../src/collision.js'
 const nearby=collisionGrid([0,0,20,20,45, 100,100,130,130,15],160)
 assert.deepEqual(nearby(6,7),[0])
 assert.deepEqual(nearby(109,112),[5])
@@ -61,10 +61,10 @@ const ell=[0,0,20,0,20,5,5,5,5,20,0,20]
 assert(!covers(ell,0,12,15,15))
 assert(covers(ell,0,12,2,15))
 console.log('Colisões em esquinas diagonais e imóveis em L verificadas.')
-import {addCrown,crownFor} from './skyline.js'
-import {packBlocks} from './blocks.js'
-import {rooftop} from './rooftop.js'
-import {finishFor,balconySpan} from './architecture.js'
+import {addCrown,crownFor} from '../src/skyline.js'
+import {packBlocks} from '../src/blocks.js'
+import {rooftop} from '../src/rooftop.js'
+import {finishFor,balconySpan} from '../src/architecture.js'
 const square=[{x:0,y:0},{x:30,y:0},{x:30,y:30},{x:0,y:30}]
 for(const [seed,expected] of [[.25,'drum'],[.69,'step'],[.92,'spire']]){
  const cap=crownFor(square,[],180,false,seed)
@@ -109,7 +109,7 @@ for(const shape of [square,roundTower])for(let i=0;i<256;i++){
 }
 console.log('256 acabamentos em torres quadradas e circulares sem coordenadas inválidas.')
 
-import {network,stopsFor,advance,signalPhase} from './junctions.js'
+import {network,stopsFor,advance,signalPhase} from '../src/junctions.js'
 {
  const net=network(200)
  const path=[{x:0,y:100},{x:100,y:100},{x:200,y:100}]
@@ -137,8 +137,8 @@ import {network,stopsFor,advance,signalPhase} from './junctions.js'
  console.log('Cruzamento, loja, fase do sinal e frenagem verificados.')
 }
 
-import {sampleWalk} from './walkers.js'
-import {signalPeriod} from './junctions.js'
+import {sampleWalk} from '../src/walkers.js'
+import {signalPeriod} from '../src/junctions.js'
 {
  const q={},r={x:0,z:0,dx:1,dz:0,phase:0,type:'cross',lane:.4}
  for(const w of [6,8,10,13,29])for(const side of [-1,1])for(const seed of [0,.35,.99]){

@@ -6,7 +6,7 @@
     "dev": "vite",
     "build": "vite build && node standalone.js",
     "preview": "node serve.js",
-    "test": "node checks.js"
+    "test": "node tests/checks.js"
   },
   "keywords": [],
   "author": "rianrp",
