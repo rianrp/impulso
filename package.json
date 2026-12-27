@@ -6,7 +6,8 @@
     "dev": "vite",
     "build": "vite build && node standalone.js",
     "preview": "node serve.js",
-    "test": "node tests/checks.js"
+    "test": "node tests/checks.js",
+    "pages": "vite build --mode english && node standalone.js && node -e \"require('fs').copyFileSync('dist/Impulso.html','docs/index.html')\""
   },
   "keywords": [],
   "author": "rianrp",

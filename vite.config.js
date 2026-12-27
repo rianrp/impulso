@@ -1,5 +1,7 @@
 import {defineConfig} from 'vite'
-export default defineConfig({
+import {english} from './english.js'
+export default defineConfig(({mode})=>({
+ plugins:mode==='english'?[english]:[],
  build:{assetsInlineLimit:100000,chunkSizeWarningLimit:800},
  base:'./'
-})
+}))

@@ -246,4 +246,7 @@ function frame(now){
  camera.updateMatrixWorld();cullBlocks(camera);renderer.clear();renderer.render(scene,camera);lines();record.frame(now,renderer.domElement,wind)
  requestAnimationFrame(frame)
 }
-travel(cities[4]);requestAnimationFrame(frame)
+const preset=new URLSearchParams(location.search).get('voo')
+const routes=new Map([['copacabana',3],['paris',4],['travessia',13],['rio',2],['vitrines',12],['tokyo',7]])
+if(routes.has(preset))period=preset==='copacabana'?3:2
+travel(cities[routes.get(preset)??4]);requestAnimationFrame(frame)
