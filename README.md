@@ -6,9 +6,9 @@ Português · [English](README.en.md)
 
 **Voe de capa sobre cidades reais, da Torre Eiffel às ruas de São Paulo.**
 
-<a href="https://github.com/rianrp/impulso/raw/refs/heads/main/download/Impulso.zip"><strong>↓ Baixar o jogo · ZIP</strong></a> &nbsp; · &nbsp; <a href="#start">Rodar localmente</a> &nbsp; · &nbsp; <a href="GUIA.md">Guia de voo</a> &nbsp; · &nbsp; <a href="LICENSE">MIT</a>
+<a href="https://rianrp.github.io/impulso/"><strong>▶ Jogar no navegador</strong></a> &nbsp; · &nbsp; <a href="#start">Rodar localmente</a> &nbsp; · &nbsp; <a href="GUIA.md">Guia de voo</a> &nbsp; · &nbsp; <a href="LICENSE">MIT</a>
 
-<img src="media/copacabana.jpg" width="100%" alt="Voo ao pôr do sol sobre a praia de Copacabana">
+<a href="https://rianrp.github.io/impulso/?voo=copacabana"><img src="media/copacabana.jpg" width="100%" alt="Voo ao pôr do sol sobre a praia de Copacabana"></a>
 
 **Three.js** &nbsp; / &nbsp; **WebGL 2** &nbsp; / &nbsp; **OpenStreetMap** &nbsp; / &nbsp; **v9.0**
 
@@ -18,13 +18,13 @@ O Impulso é um jogo de voo livre em 3D. Busque sua cidade, passe entre os préd
 
 ## Seu primeiro voo
 
-[Baixe o ZIP](https://github.com/rianrp/impulso/raw/refs/heads/main/download/Impulso.zip), extraia os arquivos e abra `Impulso.html` no Chrome. Não precisa instalar Node.js para jogar.
+Para jogar pelo arquivo local, [baixe o ZIP](https://github.com/rianrp/impulso/raw/refs/heads/main/download/Impulso.zip), extraia os arquivos e abra `Impulso.html` no Chrome. A demo online está em inglês e o arquivo local está em português.
 
 Clique no nome da cidade para mudar de destino. Experimente estes três voos.
 
-- **Copacabana** — Siga a orla e use **T** para ver o pôr do sol.
-- **Travessia · SP** — Paire sobre a Paulista até o sinal fechar e veja os pedestres atravessarem.
-- **Paris** — Contorne a torre, use **C** para mudar a câmera e **G** para gravar.
+- **[Copacabana](https://rianrp.github.io/impulso/?voo=copacabana)** — Siga a orla e use **T** para ver o pôr do sol.
+- **[Travessia · SP](https://rianrp.github.io/impulso/?voo=travessia)** — Paire sobre a Paulista até o sinal fechar e veja os pedestres atravessarem.
+- **[Paris](https://rianrp.github.io/impulso/?voo=paris)** — Contorne a torre, use **C** para mudar a câmera e **G** para gravar.
 
 | W / S | A / D | ↑ / ↓ | Shift | B | G |
 | --- | --- | --- | --- | --- | --- |
@@ -45,7 +45,7 @@ npm ci
 npm run dev
 ```
 
-Abra o endereço exibido pelo Vite. Use `npm test` para rodar os testes. Com `npm run build`, você gera o site em `dist/` e um arquivo portátil em `dist/Impulso.html`. Os mapas ainda precisam de internet.
+Abra o endereço exibido pelo Vite. Use `npm test` para rodar os testes. Com `npm run build`, você gera o site em `dist/` e um arquivo portátil em `dist/Impulso.html`. Os mapas ainda precisam de internet. Use `npm run pages` para gerar a demo em inglês em `docs/index.html`.
 
 ## Como a cidade ganha vida
 

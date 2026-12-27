@@ -6,9 +6,9 @@
 
 **Fly over real cities in a cape, from the Eiffel Tower to the streets of São Paulo.**
 
-<a href="https://github.com/rianrp/impulso/raw/refs/heads/main/download/Impulso.zip"><strong>↓ Download game · ZIP</strong></a> &nbsp; · &nbsp; <a href="#start">Run locally</a> &nbsp; · &nbsp; <a href="GUIA.md">Flight guide (PT)</a> &nbsp; · &nbsp; <a href="LICENSE">MIT</a>
+<a href="https://rianrp.github.io/impulso/"><strong>▶ Play in your browser</strong></a> &nbsp; · &nbsp; <a href="#start">Run locally</a> &nbsp; · &nbsp; <a href="GUIA.md">Flight guide (PT)</a> &nbsp; · &nbsp; <a href="LICENSE">MIT</a>
 
-<img src="media/copacabana.jpg" width="100%" alt="Sunset flight over Copacabana Beach">
+<a href="https://rianrp.github.io/impulso/?voo=copacabana"><img src="media/copacabana.jpg" width="100%" alt="Sunset flight over Copacabana Beach"></a>
 
 **Three.js** &nbsp; / &nbsp; **WebGL 2** &nbsp; / &nbsp; **OpenStreetMap** &nbsp; / &nbsp; **v9.0**
 
@@ -18,13 +18,13 @@ Impulso is a free, open-source 3D flight game. Find your hometown, weave between
 
 ## Your first flight
 
-[Download the ZIP](https://github.com/rianrp/impulso/raw/refs/heads/main/download/Impulso.zip), unzip it and open `Impulso.html` in Chrome. No Node.js installation needed to play.
+For a local copy, [download the ZIP](https://github.com/rianrp/impulso/raw/refs/heads/main/download/Impulso.zip), unzip it and open `Impulso.html` in Chrome. The online demo is in English and the downloadable game is in Portuguese.
 
 Click the city name to change destinations. Try these three flights.
 
-- **Copacabana** — Follow the coast and press **T** for sunset.
-- **Travessia · SP** — Hover over Paulista Avenue and watch pedestrians cross when traffic stops.
-- **Paris** — Circle the tower, change cameras with **C** and record with **G**.
+- **[Copacabana](https://rianrp.github.io/impulso/?voo=copacabana)** — Follow the coast and press **T** for sunset.
+- **[Travessia · SP](https://rianrp.github.io/impulso/?voo=travessia)** — Hover over Paulista Avenue and watch pedestrians cross when traffic stops.
+- **[Paris](https://rianrp.github.io/impulso/?voo=paris)** — Circle the tower, change cameras with **C** and record with **G**.
 
 | W / S | A / D | ↑ / ↓ | Shift | B | G |
 | --- | --- | --- | --- | --- | --- |
@@ -45,7 +45,7 @@ npm ci
 npm run dev
 ```
 
-Open the address printed by Vite. Run `npm test` for checks. Run `npm run build` to generate a static site in `dist/` and a portable `dist/Impulso.html`. Map data still requires internet access.
+Open the address printed by Vite. Run `npm test` for checks. Run `npm run build` to generate a static site in `dist/` and a portable `dist/Impulso.html`. Map data still requires internet access. Run `npm run pages` to rebuild the English demo in `docs/index.html`.
 
 ## How it works
 
