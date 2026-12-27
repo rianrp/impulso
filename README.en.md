@@ -6,7 +6,7 @@
 
 **Fly over real cities in a cape, from the Eiffel Tower to the streets of São Paulo.**
 
-<a href="https://rianrp.github.io/impulso/"><strong>▶ Play in your browser</strong></a> &nbsp; · &nbsp; <a href="#start">Run locally</a> &nbsp; · &nbsp; <a href="GUIA.md">Flight guide (PT)</a> &nbsp; · &nbsp; <a href="LICENSE">MIT</a>
+<a href="https://rianrp.github.io/impulso/"><strong>▶ Play in your browser</strong></a> &nbsp; · &nbsp; <a href="https://youtube.com/shorts/9u5qns5fVMQ">Watch the Short</a> &nbsp; · &nbsp; <a href="#start">Run locally</a> &nbsp; · &nbsp; <a href="GUIA.md">Flight guide (PT)</a> &nbsp; · &nbsp; <a href="LICENSE">MIT</a>
 
 <a href="https://rianrp.github.io/impulso/?voo=copacabana"><img src="media/copacabana.jpg" width="100%" alt="Sunset flight over Copacabana Beach"></a>
 

@@ -6,7 +6,7 @@ Português · [English](README.en.md)
 
 **Voe de capa sobre cidades reais, da Torre Eiffel às ruas de São Paulo.**
 
-<a href="https://rianrp.github.io/impulso/"><strong>▶ Jogar no navegador</strong></a> &nbsp; · &nbsp; <a href="#start">Rodar localmente</a> &nbsp; · &nbsp; <a href="GUIA.md">Guia de voo</a> &nbsp; · &nbsp; <a href="LICENSE">MIT</a>
+<a href="https://rianrp.github.io/impulso/"><strong>▶ Jogar no navegador</strong></a> &nbsp; · &nbsp; <a href="https://youtube.com/shorts/9u5qns5fVMQ">Ver o Short</a> &nbsp; · &nbsp; <a href="#start">Rodar localmente</a> &nbsp; · &nbsp; <a href="GUIA.md">Guia de voo</a> &nbsp; · &nbsp; <a href="LICENSE">MIT</a>
 
 <a href="https://rianrp.github.io/impulso/?voo=copacabana"><img src="media/copacabana.jpg" width="100%" alt="Voo ao pôr do sol sobre a praia de Copacabana"></a>
 
