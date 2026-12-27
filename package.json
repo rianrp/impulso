@@ -1,0 +1,32 @@
+{
+  "name": "impulso",
+  "version": "9.0.0",
+  "description": "Simulador de voo livre sobre cidades reais com Three.js e WebGL.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node standalone.js",
+    "preview": "node serve.js",
+    "test": "node checks.js"
+  },
+  "keywords": [],
+  "author": "rianrp",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^6.0.0",
+    "@fontsource/inter-tight": "^6.0.0",
+    "@mapbox/vector-tile": "^3.0.0",
+    "@photostructure/tz-lookup": "^11.8.0",
+    "earcut": "^3.3.0",
+    "pbf": "^4.0.2",
+    "suncalc": "^2.1.4",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rianrp/impulso.git"
+  }
+}
